@@ -13,13 +13,13 @@ There will be only one URL used to deploy the code. <br/>
 3. Local Machine Set up<br/>
 Let the testers follow our documentation to set up the project on their local machine.<br/>
 <br/>
-### There are two setups possible with any implementation:<br/>
+### There are two setups possible with any implementation:
 <br/>
 1. The testers are divided into 2 groups, one being the member and other part being the manager. The "Member" group is given 5 to 6 scenarios which they use to enter the Sign Up page as members. The "Manager" groups is given 3 to 4 scenarios to enter their project details and requirements. Each group uses mock data to test the algorithm.<br/>
 <br/>
 2. All the testers will act both as manager and member. Mock data is generated. They are given 2 to 3 scenarios as members and 1 to 2 scenarios as project managers. They will first sign up and then enter the project details. <br/>
 <br/>
-## What to test for:<br/>
+### What to test for:
 <br/>
 1. Installation <br/>
 <p>a. Compare time taken to install.</p>
