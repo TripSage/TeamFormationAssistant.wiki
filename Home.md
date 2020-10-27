@@ -9,4 +9,5 @@ Build an assistant which will take the project requirements, team members availa
 
 ## Wiki Walkthrough
 * Set up: Helpful for Project 3 as well as testers. <br/> 
-* 
+* Code Walkthrough: Understand the purpose for each file. <br/> 
+* Test Plan: Head start on Project 3. Includes recommendations on procedure to implement testing and breakdown of a tester's one hour of testing.
